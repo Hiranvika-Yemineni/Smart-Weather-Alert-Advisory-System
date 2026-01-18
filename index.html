@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Weather Alert & Advisory System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌦 Smart Weather Alert System</h1>
+
+    <button class="notify-btn" onclick="enableNotifications()">
+      Enable Weather Alerts
+    </button>
+
+    <form id="weatherForm">
+      <input
+        type="text"
+        id="location"
+        placeholder="Enter City or Pincode"
+        required
+      />
+      <button type="submit">Check Weather</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
